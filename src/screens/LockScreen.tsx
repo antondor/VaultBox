@@ -177,7 +177,7 @@ export const LockScreen = observer(({ navigation }: Props) => {
           }}
           className="text-center text-xs"
         >
-          EncryptedStorage + AsyncStorage
+          Powered by React Native
         </Text>
       </View>
     </View>

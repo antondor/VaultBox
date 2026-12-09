@@ -40,7 +40,7 @@ export const SettingsScreen = observer(({ navigation }: Props) => {
             />
             <Button
               label="Back"
-              variant="outline"
+              variant="secondary"
               className="h-10 px-3"
               onPress={() => navigation.goBack()}
             />
@@ -123,74 +123,6 @@ export const SettingsScreen = observer(({ navigation }: Props) => {
                 }}
                 thumbColor={theme.switchThumb}
               />
-            </View>
-          </Card>
-
-          <Card
-            style={[
-              metricsStyles.cardRadius,
-              {
-                backgroundColor: theme.surfaceBg,
-                borderColor: theme.borderColor,
-              },
-            ]}
-            className="gap-3"
-          >
-            <Text
-              style={{
-                fontFamily: 'Inter_18pt-SemiBold',
-                color: theme.textPrimary,
-              }}
-              className="text-sm"
-            >
-              Storage Inspector
-            </Text>
-
-            <View>
-              <Text
-                style={{
-                  fontFamily: 'Inter_18pt-Medium',
-                  color: theme.textPrimary,
-                }}
-                className="text-xs"
-              >
-                EncryptedStorage (Secrets)
-              </Text>
-              <Text
-                style={{
-                  fontFamily: 'Inter_18pt-Regular',
-                  color: theme.textSecondary,
-                }}
-                className="mt-0.5 text-xs"
-              >
-                Stored secrets count: {vaultStore.secrets.length}. Backed by Android Keystore and iOS Keychain.
-              </Text>
-            </View>
-
-            <View
-              style={{ backgroundColor: theme.dividerColor }}
-              className="h-px"
-            />
-
-            <View>
-              <Text
-                style={{
-                  fontFamily: 'Inter_18pt-Medium',
-                  color: theme.textPrimary,
-                }}
-                className="text-xs"
-              >
-                AsyncStorage (Preferences)
-              </Text>
-              <Text
-                style={{
-                  fontFamily: 'Inter_18pt-Regular',
-                  color: theme.textSecondary,
-                }}
-                className="mt-0.5 text-xs"
-              >
-                Current flags: biometrics = {String(vaultStore.settings.biometricsEnabled)}, darkTheme = {String(vaultStore.settings.darkThemeEnabled)}. Intended for non-sensitive UI preferences.
-              </Text>
             </View>
           </Card>
         </View>

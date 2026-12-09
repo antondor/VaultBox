@@ -84,15 +84,7 @@ export const VaultScreen = observer(({ navigation }: Props) => {
               colors={theme.titleGradient}
               style={{ fontSize: 28 }}
             />
-            <Text
-              style={{
-                fontFamily: 'Inter_18pt-Regular',
-                color: theme.textSecondary,
-              }}
-              className="mt-0.5 text-xs"
-            >
-              Items: {vaultStore.secrets.length}
-            </Text>
+
           </View>
 
           <View className="flex-row gap-2">
@@ -104,7 +96,7 @@ export const VaultScreen = observer(({ navigation }: Props) => {
             />
             <Button
               label="Lock"
-              variant="outline"
+              variant="secondary"
               className="h-10 px-3"
               onPress={handleLockVault}
             />
